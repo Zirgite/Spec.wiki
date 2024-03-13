@@ -15,23 +15,53 @@ Key Principles of Spec Design:
     Markdown Directives for AI Behavior Control:
         Use Markdown headers (e.g., ###, ####) to signal different AI behavior modes, such as interactive responses or in-depth analysis, enhancing control over AI output.
 
+
     Class Hierarchy through Headings:
         Employ headings to introduce class structures, mirroring object-oriented programming. This hierarchical approach organizes instructions and functionalities, improving navigation and scalability.
+
+# Major Functional Category
+## Sub-Category
+### Specific Functionality
 
     Task-Specific Blocks:
         Encase detailed, multi-step instructions within code blocks, treating them as comprehensive tasks for AI to execute, enhancing clarity and specificity.
 
+[Hidden Iterative Process (QSTAR Loop)]:
+
+    Task-Specific Challenge: [Description]
+    Relevant Knowledge: [Techniques]
+    Reasoning Structure: [Outline]
+
     Embedded AI Instructions in Lists:
         Utilize lists for structuring sequential tasks or decision trees, with nested lists for detailed branching, facilitating clear action paths.
+
+1. Fetch Data:
+    - From: [sources]
+    - Criteria: [parameters]
+2. Perform Analysis:
+    - Method: [techniques]
+    - Focus: [objectives]
+
 
     Parameterized Links:
         Employ links not just for navigation but also for passing parameters to AI, enabling dynamic resource utilization for specific analyses.
 
+[Perform Analysis](https://example.com?data=financial)
+
+
     Flexible Function Notation:
         Blend natural language and logical constructs for function definitions, utilizing AI's language understanding to interpret a range of programming concepts intuitively.
 
+Define Function: Calculate Average
+Description: Calculates the average from a list of numbers.
+
+
     Emoji Function Definitions:
         Introduce emojis as visually intuitive symbols for function definitions and calls, making specs more engaging and universally understandable.
+
+💡 Idea Generation:
+    • Description: Generate creative ideas based on a keyword.
+    • Emoji Function: 💡("keyword") => "Generated Idea"
 
 Enhanced Flexibility and Personalization:
 
