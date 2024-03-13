@@ -19,9 +19,9 @@ Key Principles of Spec Design:
     Class Hierarchy through Headings:
         Employ headings to introduce class structures, mirroring object-oriented programming. This hierarchical approach organizes instructions and functionalities, improving navigation and scalability.
 
-# Major Functional Category
-## Sub-Category
-### Specific Functionality
+""# Major Functional Category""
+""## Sub-Category""
+""### Specific Functionality""
 
     Task-Specific Blocks:
         Encase detailed, multi-step instructions within code blocks, treating them as comprehensive tasks for AI to execute, enhancing clarity and specificity.
